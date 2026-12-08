@@ -282,3 +282,9 @@ form .btn { margin-top: 1.5rem; }
 #erstes-mal .cards-title { margin: 0 0 2.2rem; }
 .type-cards { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 700px) { .type-cards { grid-template-columns: 1fr; } }
+.ticket { display: inline-flex; align-items: center; gap: 1.4rem; margin: .6rem auto 0; padding: 1rem 1.6rem; background: #fff; color: var(--ink); border: 4px dashed var(--ink); transform: rotate(-2deg); }
+.ticket .t-label { font-family: var(--pixel); font-size: 1rem; color: var(--pink); text-transform: uppercase; letter-spacing: .05em; }
+.ticket .t-date { font-family: var(--pixel); font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1; }
+.ticket .t-time { font-family: var(--pixel); font-size: clamp(1.3rem, 3vw, 1.8rem); }
+.ticket .annahme { color: var(--ink); }
+@media (max-width: 520px) { .ticket { flex-direction: column; gap: .4rem; } }
