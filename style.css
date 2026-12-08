@@ -273,3 +273,10 @@ form .btn { margin-top: 1.5rem; }
 .final-light .btn { background: var(--pink); color: #fff; }
 .final-light h2 { font-size: clamp(2.2rem, 6vw, 4.2rem); }
 .stat strong { white-space: nowrap; }
+.type-cards { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.type-cards .card { color: var(--ink); }
+.games { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: 1.1rem; }
+.games li { border-top: 3px dashed #111; padding-top: .9rem; line-height: 1.4; font-size: .95rem; }
+.games b { display: block; font-family: var(--pixel); font-size: 1.35rem; color: var(--pink); font-weight: 600; }
+.games span { display: block; font-weight: 700; font-size: .85rem; margin: .15rem 0 .35rem; }
+#erstes-mal .cards-title { margin: 0 0 2.2rem; }
