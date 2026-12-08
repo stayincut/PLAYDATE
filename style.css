@@ -296,3 +296,4 @@ form .btn { margin-top: 1.5rem; }
 .rules dt { font-size: 1rem; letter-spacing: .06em; }
 .rules dd { font-size: 1.15rem; }
 .ticket .annahme { font-size: .65rem; }
+.annahme, .pink-zone .annahme, .window .annahme, .card .annahme, .board li .annahme, .faq-list details .annahme, .ticket .annahme { font-family: "DM Sans", sans-serif; font-weight: 700; font-size: .72rem; letter-spacing: .06em; }
