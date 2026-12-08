@@ -288,3 +288,11 @@ form .btn { margin-top: 1.5rem; }
 .ticket .t-time { font-family: var(--pixel); font-size: clamp(1.3rem, 3vw, 1.8rem); }
 .ticket .annahme { color: var(--ink); }
 @media (max-width: 520px) { .ticket { flex-direction: column; gap: .4rem; } }
+/* Annahme als lesbares Etikett statt Sternchen */
+.annahme, .pink-zone .annahme, .window .annahme, .card .annahme, .board li .annahme, .faq-list details .annahme, .ticket .annahme {
+  display: inline-block; vertical-align: middle; line-height: 1.2; font-style: normal; white-space: nowrap;
+  font-family: var(--pixel); font-size: .72rem; letter-spacing: .03em; text-transform: uppercase;
+  color: var(--ink); background: #fde3ef; border: 2px solid var(--ink); padding: .1rem .4rem; margin-left: .3rem; cursor: help; }
+.rules dt { font-size: 1rem; letter-spacing: .06em; }
+.rules dd { font-size: 1.15rem; }
+.ticket .annahme { font-size: .65rem; }
