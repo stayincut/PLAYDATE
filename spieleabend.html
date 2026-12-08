@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
   <link rel="icon" href="img/figur.svg">
 </head>
 <body>
@@ -34,7 +34,7 @@
     <img class="deco flower-1" src="img/blume.svg" alt="">
     <div class="wrap">
       <h1>Der Spieleabend</h1>
-      <p class="lead">Ablauf, Preis und Anmeldung: Hier steht alles, was du für deinen ersten Besuch wissen musst.</p>
+      <p class="lead">Wann, wo, wie viel und wie du dich anmeldest.</p>
     </div>
   </div>
 
@@ -44,12 +44,10 @@
           <div class="window-bar"><span>spielanleitung.txt</span><span class="dots"><i></i><i></i></span></div>
           <div class="window-body rules">
             <dl>
-              <dt>Wann</dt><dd>Alle zwei Wochen, freitags von 19.00 bis 22.30 Uhr<span class="annahme" title="Annahme">*</span></dd>
-              <dt>Eintritt</dt><dd>CHF 10 pro Person</dd>
-              <dt>Inklusive</dt><dd>Alle Spiele vor Ort und eine kurze Einführung in die Regeln</dd>
-              <dt>Vorkenntnisse</dt><dd>Keine. Neue Gäste sind ausdrücklich willkommen.</dd>
-              <dt>Mitbringen</dt><dd>Nur dich und CHF 10<span class="annahme" title="Annahme">*</span></dd>
+              <dt>Wann</dt><dd>Alle zwei Wochen, freitags 19.00 bis 22.30 Uhr<span class="annahme" title="Annahme">*</span></dd>
               <dt>Wo</dt><dd>Treffpunkt PLAYDATE, Biel<span class="annahme" title="Annahme">*</span></dd>
+              <dt>Eintritt</dt><dd>CHF 10, alle Spiele und die Einführung inklusive</dd>
+              <dt>Vorkenntnisse</dt><dd>Keine</dd>
             </dl>
           </div>
         </div>
@@ -60,11 +58,10 @@
     <div class="wrap">
       <h2>So läuft der Abend</h2>
       <ol class="board">
-        <li><h3>Ankommen</h3><p>Wir begrüssen dich am Eingang, du bezahlst den Eintritt. Sag einfach, wenn du zum ersten Mal da bist.</p></li>
-        <li><h3>Tisch finden</h3><p>Wir zeigen dir einen Tisch mit freien Plätzen. Wer allein kommt, spielt so direkt mit anderen.</p></li>
-        <li><h3>Einführung</h3><p>Vor dem Start erklären wir die Regeln. Den Rest lernst du beim Spielen.</p></li>
-        <li><h3>Spielen</h3><p>Nach einer Runde kannst du bleiben, ein neues Spiel ausprobieren oder den Tisch wechseln.</p></li>
-        <li><h3>Gehen, wann du willst</h3><p>Du musst nicht bis zum Schluss bleiben.<span class="annahme" title="Annahme">*</span></p></li>
+        <li><h3>Ankommen</h3><p>Eintritt bezahlen und sagen, dass du neu bist.</p></li>
+        <li><h3>Tisch finden</h3><p>Wir setzen dich zu anderen an einen Tisch.</p></li>
+        <li><h3>Regeln lernen</h3><p>Vor dem Spiel erklären wir dir kurz, wie es geht.</p></li>
+        <li><h3>Spielen</h3><p>Bleib, so lange du Lust hast.<span class="annahme" title="Annahme">*</span></p></li>
       </ol>
     </div>
   </section>
@@ -72,7 +69,7 @@
   <section id="reservieren">
     <div class="wrap">
       <h2>Platz reservieren</h2>
-      <p style="max-width:60ch;margin-top:0">So wissen wir, wie viele Tische wir aufstellen müssen. Die Reservation ist gratis, bezahlt wird vor Ort.<span class="annahme" title="Annahme">*</span> Noch unsicher? <a href="erster-besuch.html">Hier sind die Antworten für deinen ersten Besuch.</a></p>
+      <p style="max-width:60ch;margin-top:0">Gratis, bezahlt wird vor Ort.<span class="annahme" title="Annahme">*</span></p>
       <div class="form-card" style="margin-top:2rem">
         <div class="window ">
           <div class="window-bar"><span>reservation.exe</span><span class="dots"><i></i><i></i></span></div>
@@ -88,7 +85,6 @@
               <option>Freitag, 15. Januar 2027, 19.00 Uhr</option>
             </select>
             <label class="check"><input type="checkbox" name="neu"> Ich komme zum ersten Mal.</label>
-            <label class="check"><input type="checkbox" name="allein"> Ich komme allein und möchte an einen Tisch mit anderen.</label>
             <button type="submit" class="btn">platz reservieren!</button>
             <p class="form-note">Schulprojekt: Es werden keine Daten gespeichert oder verschickt.</p>
           </form>

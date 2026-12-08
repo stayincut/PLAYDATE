@@ -257,3 +257,5 @@ form .btn { margin-top: 1.5rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.video-box p.big { font-size: clamp(1.4rem, 2.8vw, 2rem); font-weight: 700; line-height: 1.3; margin: 0 0 1rem; }
+.video-box p.big strong { color: var(--pink); }
