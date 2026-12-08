@@ -90,7 +90,6 @@
   <section id="reservieren">
     <div class="wrap">
       <h2>Platz reservieren</h2>
-      <p style="max-width:60ch;margin-top:0">Gratis, bezahlt wird vor Ort.<span class="annahme" title="Annahme">*</span></p>
       <div class="form-card" style="margin-top:2rem">
         <div class="window ">
           <div class="window-bar"><span>reservation.exe</span><span class="dots"><i></i><i></i></span></div>
@@ -100,14 +99,13 @@
             <input type="text" id="name" name="name" autocomplete="given-name" required>
             <label for="email">E-Mail</label>
             <input type="email" id="email" name="email" autocomplete="email" required>
-            <label for="datum">Datum<span class="annahme" title="Annahme">*</span></label>
+            <label for="datum">Datum</label>
             <select id="datum" name="datum">
               <option>Freitag, 18. Dezember 2026, 19.00 Uhr</option>
               <option>Freitag, 15. Januar 2027, 19.00 Uhr</option>
             </select>
             <label class="check"><input type="checkbox" name="neu"> Ich komme zum ersten Mal.</label>
             <button type="submit" class="btn">platz reservieren!</button>
-            <p class="form-note">Schulprojekt: Es werden keine Daten gespeichert oder verschickt.</p>
           </form>
           <div class="success" id="success" role="status" aria-live="polite">
             <p class="note">Juhu, dein Platz ist reserviert!</p>
