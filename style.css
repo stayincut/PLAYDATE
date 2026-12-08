@@ -280,3 +280,5 @@ form .btn { margin-top: 1.5rem; }
 .games b { display: block; font-family: var(--pixel); font-size: 1.35rem; color: var(--pink); font-weight: 600; }
 .games span { display: block; font-weight: 700; font-size: .85rem; margin: .15rem 0 .35rem; }
 #erstes-mal .cards-title { margin: 0 0 2.2rem; }
+.type-cards { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) { .type-cards { grid-template-columns: 1fr; } }
