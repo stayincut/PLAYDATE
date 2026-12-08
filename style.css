@@ -269,3 +269,7 @@ form .btn { margin-top: 1.5rem; }
 .go strong { font-family: var(--pixel); font-size: clamp(1.4rem, 2.6vw, 1.9rem); color: var(--pink); line-height: 1.1; }
 .go span { font-weight: 600; line-height: 1.35; }
 .go b { position: absolute; right: 1.3rem; top: 50%; transform: translateY(-50%); font-family: var(--pixel); font-size: 2rem; color: #111; }
+.btn-row.center { justify-content: center; margin-top: 3.5rem; }
+.final-light .btn { background: var(--pink); color: #fff; }
+.final-light h2 { font-size: clamp(2.2rem, 6vw, 4.2rem); }
+.stat strong { white-space: nowrap; }
