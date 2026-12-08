@@ -77,10 +77,19 @@ section { padding-block: 4.5rem; position: relative; }
 .pink-zone > .wrap > p a, .pink-zone .intro-text a { color: #fff; }
 
 /* Zahlen */
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
-.stat strong { display: block; font-family: var(--pixel); font-size: clamp(3rem, 7vw, 4.6rem); font-weight: 600; line-height: 1; }
-.stat span { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.intro-text { max-width: 62ch; font-weight: 500; text-transform: uppercase; font-size: .9rem; letter-spacing: .04em; line-height: 1.7; margin: 0 0 3rem; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2.2rem; }
+.stat { position: relative; background: #fff; color: var(--ink, #111); border: 4px solid #111; box-shadow: 8px 8px 0 #111; padding: 2.2rem 1.6rem 2rem; text-align: center; aspect-ratio: 5 / 7; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; transition: transform .2s steps(3); }
+.stat:nth-child(1) { transform: rotate(-3deg); }
+.stat:nth-child(2) { transform: rotate(2deg) translateY(-10px); }
+.stat:nth-child(3) { transform: rotate(-1.5deg); }
+.stat:hover { transform: rotate(0) translateY(-14px); }
+.stat img { width: 64px; height: 64px; image-rendering: pixelated; margin-bottom: .4rem; }
+.stat strong { display: block; font-family: var(--pixel); font-size: clamp(2.4rem, 5vw, 3.4rem); font-weight: 600; line-height: 1; color: var(--pink); }
+.stat span { font-size: 1rem; font-weight: 600; line-height: 1.35; max-width: 16ch; }
+.stat .c { position: absolute; font-style: normal; font-family: var(--pixel); font-size: 1.3rem; color: var(--pink); line-height: 1; }
+.stat .tl { top: .8rem; left: .9rem; }
+.stat .br { bottom: .8rem; right: .9rem; transform: rotate(180deg); }
+.intro-text { max-width: 46ch; font-weight: 600; font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.45; margin: 0 0 3.5rem; }
 
 /* Karten */
 .cards { display: grid; gap: 2.6rem 1.8rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
@@ -240,7 +249,7 @@ form .btn { margin-top: 1.5rem; }
 .hero .flower-1 { animation: spin 18s linear infinite; }
 .hero h1 { animation: pop .6s steps(6) both; }
 .hero .hook { animation: pop .6s steps(6) .35s both; }
-.hero .hook::after { content: "_"; margin-left: .15em; color: var(--pink); animation: blink 1s steps(1) infinite; }
+
 .hero .sub, .hero .btn-row { animation: pop .6s steps(6) .6s both; }
 .hero .btn { animation: nudge 4s 2s infinite; }
 .card-pink:hover .icon { animation: hop .6s steps(4) infinite; }
